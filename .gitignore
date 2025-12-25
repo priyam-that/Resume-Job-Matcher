@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# Data files (for privacy)
+tests/data/*.pdf
+tests/data/*.docx
+tests/data/*.txt
+!tests/data/README.md
+
+# Model files (large)
+app/models/*.bin
+app/models/*.pkl
+app/models/*.pt
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb

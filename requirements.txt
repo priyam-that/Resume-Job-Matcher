@@ -1,0 +1,57 @@
+# Resume-Job Matcher AI System
+# Production-grade dependencies
+
+# ========================
+# Core Framework
+# ========================
+fastapi[standard]
+uvicorn[standard]
+python-multipart # For file uploads
+
+# ========================
+# Phase 1: Document Parsing
+# ========================
+pdfplumber
+python-docx
+
+# ========================
+# Phase 2: Text Processing
+# ========================
+# Coming in Phase 2
+
+# ========================
+# Phase 3: NLP & Skill Extraction
+# ========================
+# spacy==3.7.2  # Uncomment for Phase 3
+# en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.0/en_core_web_sm-3.7.0-py3-none-any.whl
+
+# ========================
+# Phase 4: Embeddings
+# ========================
+# sentence-transformers==2.3.1  # Uncomment for Phase 4
+# torch==2.1.2
+
+# ========================
+# Phase 5-6: Advanced Features
+# ========================
+# scikit-learn==1.4.0  # For scoring algorithms
+# numpy==1.26.3
+
+# ========================
+# Phase 8: Frontend
+# ========================
+streamlit==1.30.0
+requests
+
+# ========================
+# Development & Testing
+# ========================
+pytest
+pytest-asyncio
+httpx  # For testing FastAPI
+
+# ========================
+# Utilities
+# ========================
+pydantic
+pydantic-settings

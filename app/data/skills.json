@@ -1,0 +1,71 @@
+{
+  "programming_languages": [
+    "python", "javascript", "typescript", "java", "csharp", "cplusplus",
+    "c", "ruby", "php", "go", "rust", "kotlin", "swift", "objective-c",
+    "scala", "r", "matlab", "perl", "groovy", "clojure", "elixir",
+    "haskell", "lua", "dart", "vb.net", "coffeescript"
+  ],
+  "web_frameworks": [
+    "fastapi", "django", "flask", "rails", "express", "nextjs",
+    "react", "vue", "angular", "svelte", "ember", "meteor",
+    "spring", "asp.net", "gin", "echo", "rocket", "actix"
+  ],
+  "databases": [
+    "postgresql", "mysql", "mongodb", "redis", "sqlite", "cassandra",
+    "dynamodb", "firestore", "elasticsearch", "neo4j", "influxdb",
+    "bigquery", "snowflake", "oracle", "mssql", "mariadb"
+  ],
+  "cloud_platforms": [
+    "aws", "azure", "gcp", "heroku", "digitalocean", "linode",
+    "vultr", "alibaba cloud", "ibm cloud", "oracle cloud"
+  ],
+  "devops_ci_cd": [
+    "docker", "kubernetes", "jenkins", "gitlab ci", "github actions",
+    "circleci", "travis ci", "terraform", "ansible", "puppet",
+    "chef", "helm", "prometheus", "grafana", "datadog", "newrelic"
+  ],
+  "data_science_ml": [
+    "tensorflow", "pytorch", "keras", "scikit-learn", "pandas",
+    "numpy", "scipy", "matplotlib", "seaborn", "plotly",
+    "jupyter", "xgboost", "lightgbm", "huggingface", "spacy",
+    "nltk", "gensim", "cv2", "openai", "langchain"
+  ],
+  "tools_and_platforms": [
+    "git", "github", "gitlab", "bitbucket", "jira", "confluence",
+    "slack", "trello", "asana", "monday", "notion", "linear",
+    "vim", "vscode", "intellij", "pycharm", "eclipse", "xcode"
+  ],
+  "soft_skills": [
+    "communication", "leadership", "team work", "problem solving",
+    "critical thinking", "time management", "project management",
+    "agile", "scrum", "kanban", "mentoring", "negotiation",
+    "presentation", "documentation", "attention to detail"
+  ],
+  "methodologies": [
+    "agile", "scrum", "kanban", "waterfall", "lean", "six sigma",
+    "tdd", "bdd", "ddd", "microservices", "serverless", "event driven"
+  ],
+  "concepts": [
+    "rest api", "graphql", "rest apis", "microservices", "monolith",
+    "caching", "load balancing", "database replication", "sharding",
+    "indexing", "query optimization", "horizontal scaling",
+    "vertical scaling", "eventual consistency", "acid transactions",
+    "machine learning", "deep learning", "nlp", "computer vision",
+    "recommendation systems", "time series", "eda",
+    "feature engineering", "model training", "model evaluation",
+    "cross validation", "hyperparameter tuning"
+  ],
+  "version_control": [
+    "git", "github", "gitlab", "bitbucket", "mercurial", "subversion"
+  ],
+  "qa_testing": [
+    "junit", "pytest", "mocha", "jest", "rspec", "testng",
+    "selenium", "cypress", "playwright", "appium", "jmeter",
+    "postman", "insomnia", "soapui", "loadrunner"
+  ],
+  "security": [
+    "oauth", "jwt", "ssl", "tls", "encryption", "hashing",
+    "penetration testing", "security audit", "cve", "owasp",
+    "authentication", "authorization", "firewall", "vpn"
+  ]
+}
